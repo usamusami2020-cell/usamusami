@@ -131,3 +131,8 @@ a{color:var(--forest)}
   .topic{grid-template-columns:1fr;gap:24px;padding:38px 0}
   .topic.flip .topic-media{order:0}
 }
+
+/* article subheadings, FAQ and start-here (2026-12-24) */
+.article-body h2{font-size:1.45rem;margin:34px 0 14px;color:var(--forest-deep)}
+.article-body h3{font-size:1.12rem;margin:24px 0 8px;color:var(--forest)}
+#start-here .card h3{font-size:1.12rem}
